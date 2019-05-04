@@ -18,6 +18,7 @@ These are the various building blocks of Research Connect. They are found in src
 ### [Filter](https://github.com/cornell-dti/research-connect/tree/master/src/components/Filter)
 
 ### [Footer](https://github.com/cornell-dti/research-connect/tree/master/src/components/Footer) 
+* The footer content and styling found on all pages of the website. 
 
 ### [LandingPage](https://github.com/cornell-dti/research-connect/tree/master/src/components/LandingPage)
 
