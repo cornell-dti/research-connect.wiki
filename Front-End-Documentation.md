@@ -1,14 +1,14 @@
 # Components Hierarchy
 
-### Application List
+### [ApplicationList](https://github.com/cornell-dti/research-connect/tree/master/src/components/ApplicationList)
 
-### Auto Suggest 
+### [AutoSuggest](https://github.com/cornell-dti/research-connect/tree/master/src/components/AutoSuggest) 
 
-### Course Select
+### [CourseSelect](https://github.com/cornell-dti/research-connect/tree/master/src/components/CourseSelect)
 
-### Dashboard Action
+### [DashboardAction](https://github.com/cornell-dti/research-connect/tree/master/src/components/DashboardAction)
 
-### Email Dialog 
+### [EmailDialog](https://github.com/cornell-dti/research-connect/tree/master/src/components/EmailDialog) 
 
 ### Error 
 
