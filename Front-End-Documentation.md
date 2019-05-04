@@ -1,24 +1,22 @@
 # Components Hierarchy
 
-## Application List
+### Application List
 
-## Auto Suggest 
+### Auto Suggest 
 
-## Course Select
+### Course Select
 
-## Dashboard Action
+### Dashboard Action
 
-## Detail 
+### Email Dialog 
 
-## Email Dialog 
+### Error 
 
-## Error 
+### Faculty
 
-## Faculty
+### Filter
 
-## Filter
+### Footer 
 
-## Footer 
-
-## Landing Page
+### Landing Page
 
