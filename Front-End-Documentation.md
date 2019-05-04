@@ -1,5 +1,5 @@
 # Components Hierarchy
-These are found in src/components. These are the various pieces of Research Connect. 
+These are the various building blocks of Research Connect. They are found in src/components. 
 
 ### [ApplicationList](https://github.com/cornell-dti/research-connect/tree/master/src/components/ApplicationList)
 
