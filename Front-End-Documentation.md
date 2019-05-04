@@ -22,6 +22,7 @@ These are the various building blocks of Research Connect. They are found in src
 ### [LandingPage](https://github.com/cornell-dti/research-connect/tree/master/src/components/LandingPage)
 
 ### [Navbars](https://github.com/cornell-dti/research-connect/tree/master/src/components/Navbars)
+* Responsible for generating the navbars used on the website. There are three sub-components: the guestNavbar for those not logged in, studentNavbar for students logged in, and professorNavbar, for the professors logged in. 
 
 ### [Opportunity](https://github.com/cornell-dti/research-connect/tree/master/src/components/Opportunity) 
 
