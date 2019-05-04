@@ -1,4 +1,5 @@
 # Components Hierarchy
+These are found in src/components. These are the various pieces of Research Connect. 
 
 ### [ApplicationList](https://github.com/cornell-dti/research-connect/tree/master/src/components/ApplicationList)
 
@@ -10,13 +11,24 @@
 
 ### [EmailDialog](https://github.com/cornell-dti/research-connect/tree/master/src/components/EmailDialog) 
 
-### Error 
+### [Error](https://github.com/cornell-dti/research-connect/tree/master/src/components/Error) 
 
-### Faculty
+### [Faculty](https://github.com/cornell-dti/research-connect/tree/master/src/components/Faculty)
 
-### Filter
+### [Filter](https://github.com/cornell-dti/research-connect/tree/master/src/components/Filter)
 
-### Footer 
+### [Footer](https://github.com/cornell-dti/research-connect/tree/master/src/components/Footer) 
 
-### Landing Page
+### [LandingPage](https://github.com/cornell-dti/research-connect/tree/master/src/components/LandingPage)
 
+### [Navbars](https://github.com/cornell-dti/research-connect/tree/master/src/components/Navbars)
+
+### [Opportunity](https://github.com/cornell-dti/research-connect/tree/master/src/components/Opportunity) 
+
+### [OpportunitySelect](https://github.com/cornell-dti/research-connect/tree/master/src/components/OpportunitySelect)
+
+### [Star](https://github.com/cornell-dti/research-connect/tree/master/src/components/Star)
+
+### [StarredItems](https://github.com/cornell-dti/research-connect/tree/master/src/components/StarredItems)
+
+### [Utils.js](https://github.com/cornell-dti/research-connect/blob/master/src/components/Utils.js)
