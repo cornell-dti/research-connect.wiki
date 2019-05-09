@@ -15,6 +15,7 @@ These are the various building blocks of Research Connect. They are found in src
 
 ### [Faculty](https://github.com/cornell-dti/research-connect/tree/master/src/components/Faculty)
 
+
 ### [Filter](https://github.com/cornell-dti/research-connect/tree/master/src/components/Filter)
 contains subcomponents each responsible for a different filter, below (except Filter) are wrappers for Filter and require a function that lifts the state up
 * CompensationFilter
@@ -26,9 +27,8 @@ contains subcomponents each responsible for a different filter, below (except Fi
     * filterType: string, this is variable name in the parent state's associated with that filter, generic object
     * label: string, label for the filter, ie. "School Year"
     * updateFilterOption: func, lifts the state up
-    * choices: object, contains all the choices in an association list, (key, value) where key is what is sent to the database, value is what the user sees, this is necessary because we don't want to send "Cloud Computing and/or Distributed systems" to the backend, instead we send "cc"
+    * choices: object, contains all the choices in an association list, (key, value) where key is what is sent to the database, value is what the user sees, this is necessary because we don't want to send "Cloud Computing and/or Distributed systems" to the backend, instead we send "cc" (these are stored in Utils)
     * type: string, determines generation method 
-
 
 ### [Footer](https://github.com/cornell-dti/research-connect/tree/master/src/components/Footer) 
 the footer content and styling on all pages
@@ -44,9 +44,24 @@ responsible for generating the navbar (contains subcomponents):
 * VariableNavbar that returns one of the above given a role, and the current page (so navbar item corresponding to the current page is highlighted)
 
 ### [Opportunity](https://github.com/cornell-dti/research-connect/tree/master/src/components/Opportunity) 
-isn't currently being used (it might have been used before to redirect you to the opportunity's page)
+contains subcomponents for generating a list of opportunities
+* OpportunityBox, wrapper for OpportunityList, retrieves data from database
+    * filteredOptions, searching for use below
+* OpportunityList, filters out opportunities that don't match the requirements and generates those that do
+    * data, information from the database
+    * filteredOptions, user's filters
+    * searching, user's searches
+* Opportunity, formats the information for a single item in the list
+    * updateStar: func, starred: bool, opId: int, necessary for starring functionality (refer below)
+    * prereqsMatch
+    * opens
+    * closes
+    * title
+    * projectDescription
+    * undergradTasks
 
 ### [OpportunitySelect](https://github.com/cornell-dti/research-connect/tree/master/src/components/OpportunitySelect)
+isn't currently being used (it might have been used before to redirect you to the opportunity's page)
 
 ### [Star](https://github.com/cornell-dti/research-connect/tree/master/src/components/Star)
 responsible for clicking functionality/updating color of star to reflect the user’s actions, ie. if the star is grey, and the user clicks it, the star turns yellow and the database stores that the user has starred said item, requires a parent function that updates the database
@@ -60,8 +75,6 @@ generates only starred opportunities/faculty and a display containing a redirect
     * type: string, "opportunity" or "faculty"
     * limit: number, #of items to display
     * label: string, ex. "Your Saved Opportunities" what to display above the starred items
-
-
 
 ### [Utils.js](https://github.com/cornell-dti/research-connect/blob/master/src/components/Utils.js) 
 various functions used across the app. 
