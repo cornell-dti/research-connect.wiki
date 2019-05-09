@@ -11,7 +11,7 @@ TODO
 is a subcomponent used in creating an opportunity and student profile that allows user to type their courses into an input and then adds them to a list 
 
 ### [DashboardAction](https://github.com/cornell-dti/research-connect/tree/master/src/components/DashboardAction)
-currently used for outdated professor dashboard, redirects user to different pages
+used for outdated professor dashboard, redirects user to different pages
 
 ### [Detail](https://github.com/cornell-dti/research-connect/tree/master/src/components/Detail)
 contains subcomponents for different details of posting an opportunity, similar to Filter
@@ -46,8 +46,8 @@ the footer content and styling on all pages
 ### [LandingPage](https://github.com/cornell-dti/research-connect/tree/master/src/components/LandingPage)
 contains the subcomponent for the search bar
 
-### [Navbars](https://github.com/cornell-dti/research-connect/tree/master/src/components/Navbars)
-responsible for generating the navbar (contains subcomponents):
+### [Navbars](https://github.com/cornell-dti/research-connect/tree/master/src/components/Navbars) 
+generates the navbar (contains subcomponents):
 * GuestNavbar for those not logged in
 * StudentNavbar for students logged in
 * ProfessorNavbar for the professors logged in
@@ -71,16 +71,16 @@ contains subcomponents for generating a list of opportunities
     * undergradTasks
 
 ### [OpportunitySelect](https://github.com/cornell-dti/research-connect/tree/master/src/components/OpportunitySelect)
-isn't currently being used (it might have been used before to redirect you to the opportunity's page)
+not used (it might have been used before to redirect you to the opportunity's page)
 
 ### [Star](https://github.com/cornell-dti/research-connect/tree/master/src/components/Star)
-responsible for clicking functionality/updating color of star to reflect the user’s actions, ie. if the star is grey, and the user clicks it, the star turns yellow and the database stores that the user has starred said item, requires a parent function that updates the database
+clicking functionality/updating color for a star to reflect the user’s actions, ie. if the star is grey, and the user clicks it, the star turns yellow and the database stores that the user has starred said item, requires a parent function that updates the database
 * prop requirements:
     * starred: bool, indicating whether the star is yellow or grey
     * update: func, lifts the state up and updates the database
 
 ### [StarredItems](https://github.com/cornell-dti/research-connect/tree/master/src/components/StarredItems)
-generates only starred opportunities/faculty and a display containing a redirect to a page with those items
+generates only starred opportunities/faculty and a redirect to a page with those items
 * prop requirements:
     * type: string, "opportunity" or "faculty"
     * limit: number, #of items to display
