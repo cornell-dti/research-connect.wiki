@@ -2,19 +2,29 @@
 These are the various building blocks of Research Connect. They are found in src/components. 
 
 ### [ApplicationList](https://github.com/cornell-dti/research-connect/tree/master/src/components/ApplicationList)
+displays the applications to an opportunity that the professor posted, only used on outdated professor side, contains subcomponents structured in the same way as Opportunity (except Opportunity is done inside of OpportunityList)
 
-### [AutoSuggest](https://github.com/cornell-dti/research-connect/tree/master/src/components/AutoSuggest) 
+### [AutoSuggest](https://github.com/cornell-dti/research-connect/tree/master/src/components/AutoSuggest)
+TODO 
 
 ### [CourseSelect](https://github.com/cornell-dti/research-connect/tree/master/src/components/CourseSelect)
+is a subcomponent used in creating an opportunity and student profile that allows user to type their courses into an input and then adds them to a list 
 
 ### [DashboardAction](https://github.com/cornell-dti/research-connect/tree/master/src/components/DashboardAction)
+currently used for outdated professor dashboard, redirects user to different pages
 
-### [EmailDialog](https://github.com/cornell-dti/research-connect/tree/master/src/components/EmailDialog) 
+### [Detail](https://github.com/cornell-dti/research-connect/tree/master/src/components/Detail)
+contains subcomponents for different details of posting an opportunity, similar to Filter
 
-### [Error](https://github.com/cornell-dti/research-connect/tree/master/src/components/Error) 
+### [EmailDialog](https://github.com/cornell-dti/research-connect/tree/master/src/components/EmailDialog)
+TODO
+
+### [Error](https://github.com/cornell-dti/research-connect/tree/master/src/components/Error)
+the 404 page
 
 ### [Faculty](https://github.com/cornell-dti/research-connect/tree/master/src/components/Faculty)
-
+contains subcomponents for generating a list of faculty, all similar to Opportunity
+* RichTextEditor, embedded emailing
 
 ### [Filter](https://github.com/cornell-dti/research-connect/tree/master/src/components/Filter)
 contains subcomponents each responsible for a different filter, below (except Filter) are wrappers for Filter and require a function that lifts the state up
